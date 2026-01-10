@@ -3,8 +3,8 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50">
-      <main className="flex w-full max-w-3xl flex-col items-center gap-10 py-24 px-10 bg-white rounded-lg shadow">
+    <div className="flex min-h-screen items-center justify-center bg-slate-100">
+      <main className="flex w-full max-w-3xl flex-col items-center gap-10 py-24 px-10 bg-slate-50 rounded-lg shadow-lg">
         <Image
           src="/images/book1.png"
           alt="The Cozy Corner"
@@ -14,10 +14,10 @@ export default function Home() {
         />
 
         <div className="text-center">
-          <h1 className="text-3xl font-semibold tracking-tight">
+          <h1 className="text-3xl font-semibold tracking-tight" style={{ color: '#1e293b' }}>
             Welcome to The Cozy Corner
           </h1>
-          <p className="mt-4 text-zinc-600">
+          <p className="mt-4" style={{ color: '#1e293b' }}>
             A cozy online bookstore with hand-picked recommendations for every
             reader.
           </p>
@@ -26,14 +26,14 @@ export default function Home() {
         <div className="flex gap-4">
           <Link
             href="/books"
-            className="flex h-12 items-center justify-center rounded-full bg-black px-6 text-white hover:bg-zinc-800"
+            className="flex h-12 items-center justify-center rounded-full bg-slate-700 px-6 text-white hover:bg-slate-800"
           >
             Browse Books
           </Link>
 
           <Link
             href="/about"
-            className="flex h-12 items-center justify-center rounded-full border px-6 hover:bg-zinc-100"
+            className="flex h-12 items-center justify-center rounded-full border-2 border-slate-700 px-6 text-slate-700 hover:bg-slate-100"
           >
             Learn More
           </Link>
