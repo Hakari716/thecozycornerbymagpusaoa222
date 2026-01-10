@@ -19,7 +19,9 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
+    
     <html lang="en">
+      <head><meta name="google-site-verification" content="sJdZ262MSHg4gpn6f_S_qsGz__GqjY7ZjODWfE_eUxE" /></head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-zinc-50`}
       >
